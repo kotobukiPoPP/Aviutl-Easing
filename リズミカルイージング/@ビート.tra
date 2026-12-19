@@ -1,0 +1,184 @@
+@’¼ü
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=x
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@2æ
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=(1-x)^2
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@3æ
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=(1-x)^3
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@4æ
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=(1-x)^4
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@5æ
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=(1-x)^5
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@Žw”ŠÖ”
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=2^(-10*x)-0.001
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@•ú•¨ü
+--param:120
+--speed:0,0
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(60/bpm))/(60/bpm)
+local y=1-(2*x-1)^2
+
+local n=math.modf(obj.getpoint("time")/(60/bpm))
+local n=n%2
+
+if ((obj.getpoint("accelerate")==true and n==0) or (obj.getpoint("decelerate")==true and n==1)) then
+  y=0
+end
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+
+

@@ -1,0 +1,70 @@
+@瞬間ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=s/(step-1)
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y
+
+
+@2乗ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=(s+1-(1-x)^2)/step
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y
+
+
+@3乗ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=(s+1-(1-x)^3)/step
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y
+
+
+@4乗ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=(s+1-(1-x)^4)/step
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y
+
+
+@5乗ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=(s+1-(1-x)^5)/step
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y
+
+
+@指数関数ステップ
+--param:4
+local step=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local s,x=math.modf(ratio*step)
+local y=(s+(1-2^(-10*x))*1.001)/step
+local st = obj.getpoint(index)
+local ed = obj.getpoint(index+1)
+return st + (ed-st)*y

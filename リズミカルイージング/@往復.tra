@@ -1,0 +1,163 @@
+@uŠÔ‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = 0 
+else
+  y = 1
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@2æ‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = (1-x)^2
+else
+  y = -(x-2)^2+1
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@3æ‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = (1-x)^3
+else
+  y = (x-2)^3+1
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@4æ‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = (1-x)^4
+else
+  y = -(x-2)^4+1
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+
+@5æ‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = (1-x)^5
+else
+  y = (x-2)^5+1
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+@w”ŠÖ”‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=2*(obj.getpoint("time")%(120/bpm))/(120/bpm)
+
+if(x<1) then
+  y = 2^(-10*x)-0.001
+else
+  y = 1-(2^(10*(-x+1)))*1.001
+end
+
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y
+
+
+@OŠpŠÖ”‰•œ
+--param:120
+local bpm=obj.getpoint("param")
+
+local index,ratio = math.modf(obj.getpoint("index"))
+local x=(obj.getpoint("time")%(120/bpm))/(120/bpm)
+local y=(1-math.sin(2*math.pi*x))/2
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+return st + (ed-st)*y

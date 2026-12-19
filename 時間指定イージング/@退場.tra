@@ -1,0 +1,111 @@
+@íºê¸
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+local y=tr
+return st + (ed-st)*y
+
+
+
+
+@2éüä÷êî
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+local y=tr^2
+return st + (ed-st)*y
+
+
+
+@3éüä÷êî
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+local y=tr^3
+return st + (ed-st)*y
+
+
+@4éüä÷êî
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+local y=tr^4
+return st + (ed-st)*y
+
+
+
+@5éüä÷êî
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+local y=tr^5
+return st + (ed-st)*y
+
+
+
+
+@éwêîä÷êî
+--param:1000
+
+local index,ratio = math.modf(obj.getpoint("index"))
+
+st = obj.getpoint(index)
+ed = obj.getpoint(index+1)
+tr = 1+1000*(obj.getpoint("time")-obj.getpoint("time",index+1))/obj.getpoint("param")
+
+if( tr < 0 ) then
+  tr=0
+end
+
+if(tr==0) then
+	y=0
+else
+	y= 2^(10*(tr-1))-0.001
+end
+
+return st + (ed-st)*y

@@ -1,0 +1,104 @@
+@直線
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+if(ratio<0.5) then
+  y = 2*ratio
+else
+  y = 2-2*ratio
+end
+
+return st + (ed-st)*y
+
+
+@2乗
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+local y = -4*(ratio-1/2)^2+1
+
+return st + (ed-st)*y
+
+@3乗
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+if(ratio<0.5) then
+  y = 8*(ratio-1/2)^3+1
+else
+  y = -8*(ratio-1/2)^3+1
+end
+
+return st + (ed-st)*y
+
+@4乗
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+local y = -16*(ratio-1/2)^4+1
+
+return st + (ed-st)*y
+
+@5乗
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+if(ratio<0.5) then
+  y = 32*(ratio-1/2)^5+1
+else
+  y = -32*(ratio-1/2)^5+1
+end
+
+return st + (ed-st)*y
+
+@サインカーブ
+local index,ratio = math.modf(obj.getpoint("index"))
+
+if (ratio==0) and (index>0) then
+  st = obj.getpoint(index-1)
+  ed = obj.getpoint(index)
+else
+  st = obj.getpoint(index)
+  ed = obj.getpoint(index+1)
+end
+
+local y=math.sin(ratio*math.pi)
+if(ratio==0) then
+  y=0
+end
+return st + (ed-st)*y
